@@ -1,0 +1,241 @@
+/* Page background */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #eef2ff, #dbeafe);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Header */
+.heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #2563eb;
+  padding: 20px 0;
+  font-size: 24px;
+  color: white;
+  font-weight: 600;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Container */
+.name_container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  height: 70vh;
+  flex-wrap: wrap;
+}
+
+/* Buttons */
+.btn {
+  padding: 12px 28px;
+  border-radius: 30px;
+  background: white;
+  border: 2px solid #2563eb;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hover effect for all buttons */
+.btn:hover {
+  background: #2563eb;
+  color: white;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+/* Click effect */
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* Individual button hover effects with nicknames */
+.btn1:hover::after {
+  content: "Bhalu 🧸"; 
+  color: white;
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #2563eb;
+}
+
+/* Header */
+.heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #2563eb;
+  padding: 20px 0;
+  font-size: 24px;
+  color: white;
+  font-weight: 600;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: relative; /* Add this */
+}
+
+/* Hide original text on hover */
+.heading:hover {
+  color: transparent;
+}
+
+/* Show new text on hover */
+.heading:hover::after {
+  content: "Apna Kaam kr name select kr";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.btn2:hover::after {
+  content: "Cyber 💻"; 
+  color: white;
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #2563eb;
+}
+
+.btn3:hover::after {
+  content: "Dino🦕"; 
+  color: white;
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #2563eb;
+}
+
+.btn4:hover::after {
+  content: "Chismish 👓"; 
+  color: white;
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #2563eb;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .name_container {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .btn {
+    width: 200px;
+  }
+}
+
+/* Navbar Styling */
+/* Navbar Styling */
+.Navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #2563eb;
+  box-shadow: 0 2px 10px rgba(110, 69, 69, 0.1);
+  
+}
+
+/* Teddy Bear Logo */
+.Navbar p {
+  font-size: 2rem;
+  margin: 0;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  color: white;
+  font-weight: bolder;
+}
+
+.Navbar p:hover {
+  transform: scale(1.1);
+}
+
+/* Navigation List */
+.Navbar ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 30px;
+  align-items: center;
+}
+
+/* Navigation Items */
+.Navbar li {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: white;
+  cursor: pointer;
+  padding: 8px 20px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.Navbar li:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .Navbar {
+    padding: 15px 25px;
+  }
+
+  .Navbar p {
+    font-size: 1.8rem;
+  }
+
+  .Navbar ul {
+    gap: 15px;
+  }
+
+  .Navbar li {
+    font-size: 1rem;
+    padding: 6px 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .Navbar {
+    padding: 12px 20px;
+  }
+
+  .Navbar p {
+    font-size: 1.5rem;
+  }
+
+  .Navbar ul {
+    gap: 10px;
+  }
+
+  .Navbar li {
+    font-size: 0.9rem;
+    padding: 5px 12px;
+  }
+}
